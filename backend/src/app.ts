@@ -10,8 +10,7 @@ const app = express();
 
 // Add more domains here (or set ALLOWED_ORIGINS env as comma-separated list)
 const allowedOrigins: string[] = [
-  // 'https://example.com',
-  // 'https://app.my-domain.com',
+  "https://research-paper-reading-tracker-blond.vercel.app",
   ...(process.env.ALLOWED_ORIGINS ? process.env.ALLOWED_ORIGINS.split(',').map(s => s.trim()).filter(Boolean) : []),
 ];
 
